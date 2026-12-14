@@ -88,7 +88,7 @@ runs:
         # Seeds are saved under unique keys, so the prefix restores the newest one.
         - id: restore
           if: ${{ inputs.seedHome != 'true' }}
-          uses: actions/cache/restore@v4
+          uses: actions/cache/restore@v6
           with:
               path: ${{ steps.install.outputs.archive }}
               key: ${{ steps.install.outputs.key-prefix }}newest
@@ -108,7 +108,7 @@ runs:
           run: bash "${GITHUB_ACTION_PATH}/seed-adguard-cli-home.sh" "${CLI}" "${ARCHIVE}"
 
         - if: ${{ inputs.seedHome == 'true' }}
-          uses: actions/cache/save@v4
+          uses: actions/cache/save@v6
           with:
               path: ${{ steps.install.outputs.archive }}
               key: ${{ steps.install.outputs.key-prefix }}${{ github.run_id }}-${{ github.run_attempt }}

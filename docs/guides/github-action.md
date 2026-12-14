@@ -225,6 +225,9 @@ The setup step's inputs and outputs:
 | `manifest` | Output | Workspace-relative path of the module manifest; pass it as `blockerModules`. |
 | `homeRestored` | Output | `'true'` when the run restored a seed. |
 
+A self-hosted runner needs Actions Runner 2.327.1 or newer: both cache steps of the setup step run
+`actions/cache@v6` on the Node.js 24 runtime.
+
 How the module is built from this repository's sources is in
 [DEVELOPMENT.md](../../DEVELOPMENT.md#build-the-adguard-cli-module).
 

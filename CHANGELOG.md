@@ -10,6 +10,11 @@ The format is based on [Keep a Changelog], and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Changed the AdGuard CLI setup step to `actions/cache@v6`: a self-hosted runner needs
+  Actions Runner 2.327.1 or newer.
+
 ## [1.3.0] - 2026-11-23
 
 ### Added
