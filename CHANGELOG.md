@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog], and this project adheres to
 
 ## [Unreleased]
 
+### Changed
+
+- Raised the required pnpm version to 12.26.0 to fix CVE-2026-55698.
+
 ## [1.3.1] - 2026-12-14
 
 ### Changed

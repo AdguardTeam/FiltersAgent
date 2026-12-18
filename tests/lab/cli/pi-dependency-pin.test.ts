@@ -9,11 +9,11 @@ import { describe, expect, it } from 'vitest';
  * The whole family is published together from one repository and the publisher ships a
  * `npm-shrinkwrap.json` inside `@earendil-works/pi-coding-agent` that pins every sibling to the
  * exact release it was tested with. pnpm ignores a dependency's nested shrinkwrap, and the sibling
- * ranges are carets, so without the `pnpm.overrides` block in package.json a plain install floats
- * the loop, the client and the protocol off the two versions package.json pins directly. That
- * produced a real mixed tree on this branch: `src/pi/runtime.ts` built a `Model` from pi-ai 0.84.1
- * and handed it to a `ModelRuntime` whose pi-agent-core had resolved to 0.84.4, a combination the
- * vendor never shipped.
+ * ranges are carets, so without the `overrides` block in `pnpm-workspace.yaml` a plain install
+ * floats the loop, the client and the protocol off the two versions package.json pins directly.
+ * That produced a real mixed tree on this branch: `src/pi/runtime.ts` built a `Model` from pi-ai
+ * 0.84.1 and handed it to a `ModelRuntime` whose pi-agent-core had resolved to 0.84.4, a
+ * combination the vendor never shipped.
  */
 const PI_SCOPE = '@earendil-works/';
 

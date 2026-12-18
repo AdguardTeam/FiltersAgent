@@ -44,7 +44,7 @@ the AdGuard CLI module and the action.
 | Tool | Version | Why |
 | --- | --- | --- |
 | Node.js | 24 or newer (`engines.node` in `package.json`) | Runtime |
-| pnpm | 10.x (lockfile `lockfileVersion: '9.0'`) | The only supported package manager |
+| pnpm | `>=12.26.0 <13` (`engines.pnpm`; lockfile `lockfileVersion: '9.0'`) | The only supported package manager |
 | An LLM endpoint | OpenAI chat-completions or Anthropic Messages API | Powers the agent loop and the vision review |
 | A GitHub token | Public read access | Reading issues; not needed for offline runs |
 | `gh`, `jq`, `perl` | Any recent | `scripts/copy-upstream-issue.sh` |

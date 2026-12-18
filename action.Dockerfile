@@ -34,7 +34,7 @@ ENV CLOAKBROWSER_CACHE_DIR=/opt/cloakbrowser \
 WORKDIR /app
 
 RUN corepack enable \
-    && corepack prepare pnpm@10.33.4 --activate
+    && corepack prepare pnpm@12.26.0 --activate
 
 # Every run clones or fetches the filters checkout through this git, and the pinned extension
 # release unpacks through unzip; `safe.directory` covers the mounted checkout, which belongs to
@@ -55,7 +55,7 @@ RUN apt-get update \
     && unzip -t /tmp/git-proof.zip \
     && rm -rf /tmp/git-proof /tmp/git-clone /tmp/git-proof.zip
 
-COPY package.json pnpm-lock.yaml tsconfig.json ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml tsconfig.json ./
 
 # No `pnpm store prune` here on purpose: node_modules lives on the layer while the store rides
 # the cache mount, so cross-filesystem imports fall back to copies, every store file keeps

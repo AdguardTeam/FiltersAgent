@@ -1,0 +1,22 @@
+# pnpm 12 runs no dependency install scripts unless allowBuilds lists them
+# (strictDepBuilds is true by default). Each entry denies a script the project
+# does not need: @google/genai's preinstall only prints a no-op message,
+# esbuild and unrs-resolver get their platform binaries from locked optional
+# dependencies, and protobufjs's postinstall only prints a version warning.
+allowBuilds:
+    '@google/genai': false
+    esbuild: false
+    protobufjs: false
+    unrs-resolver: false
+
+# pnpm 11 and 12 no longer read the pnpm field in package.json, so the
+# overrides live in pnpm-workspace.yaml.
+overrides:
+    brace-expansion@1: ^1.1.12
+    brace-expansion@5: ^5.0.9
+    '@earendil-works/pi-agent-core': 0.84.1
+    '@earendil-works/pi-ai': 0.84.1
+    '@earendil-works/pi-client': 0.84.1
+    '@earendil-works/pi-protocol': 0.84.1
+    '@earendil-works/pi-telemetry': 0.84.1
+    '@earendil-works/pi-tui': 0.84.1

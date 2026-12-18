@@ -71,8 +71,9 @@ file, skills, other blockers, rule placement, linting and the report template.
 
 ### Run it locally
 
-You need Node.js 24 or newer, [pnpm](https://pnpm.io) and the same LLM
-provider settings.
+You need Node.js 24 or newer, [pnpm](https://pnpm.io) 12.26.0
+(`>=12.26.0 <13`, as `engines.pnpm` declares) and the same LLM provider
+settings. Install pnpm with `npm install -g pnpm@12.26.0`.
 
 ```bash
 pnpm install

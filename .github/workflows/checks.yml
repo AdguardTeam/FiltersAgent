@@ -36,7 +36,7 @@ jobs:
             - name: Set up pnpm
               run: |
                   corepack enable
-                  corepack prepare pnpm@10 --activate
+                  corepack prepare pnpm@12.26.0 --activate
 
             - name: Install dependencies
               run: pnpm install --frozen-lockfile

@@ -28,11 +28,12 @@ on:
             # receives (and what .dockerignore excludes from it) must never break the image
             # silently.
             - .dockerignore
-            # The frozen-lockfile layer reads `package.json` and the lockfile together, so either
-            # one alone can break it — a dependency added without regenerating the lock, or an
-            # `engines`/`packageManager` bump.
+            # The frozen-lockfile layer reads `package.json`, the lockfile and the pnpm workspace
+            # settings together, so any one alone can break it — a dependency added without
+            # regenerating the lock, or an `engines`/`packageManager` bump.
             - package.json
             - pnpm-lock.yaml
+            - pnpm-workspace.yaml
             - .github/workflows/action-image-check.yml
 
 permissions: {}

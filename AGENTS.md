@@ -50,6 +50,7 @@ historical issues as a benchmark.
 filters-agent/
 ├── action.yml                 # GitHub Action metadata; the container boots src/action/
 ├── action.Dockerfile          # Action image: Chromium, Firefox, the sources run through tsx
+├── pnpm-workspace.yaml        # pnpm overrides and dependency build-script allowlist
 ├── src/                       # Everything the action ships
 │   ├── action/                # Action entry point and input binding
 │   ├── entry/                 # One issue run and the backlog, shared by the action and the CLI
@@ -355,7 +356,7 @@ Write few, durable, high-value tests — not tests for everything.
 
 - Use `pnpm` for every dependency and script command.
 - `@earendil-works/pi-*` packages are pinned to one exact version and kept in step through
-  `pnpm.overrides` in `package.json`.
+  `overrides` in `pnpm-workspace.yaml`.
 - Prefer the standard library when it solves the problem; add a dependency only for significant
   value, from a well-established, actively maintained project.
 - Minimize the dependency count; justify every addition.

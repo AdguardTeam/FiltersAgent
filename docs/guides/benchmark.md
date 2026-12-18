@@ -21,7 +21,7 @@ the key, the models, and optionally the prices.
 
 You need:
 
-- **Node.js 24 or newer** and **pnpm 10**.
+- **Node.js 24 or newer** and **pnpm 12** (`>=12.26.0 <13`).
 - **git** and network access to `github.com`. Each case clones
   AdguardFilters at the commit before the fix and assembles the reporter's
   extension build from release code and the pinned autobuild filter lists.
